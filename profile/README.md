@@ -16,7 +16,7 @@
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <a href="https://morphe.ai/products"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/morphe-ai/.github/HEAD/profile/assets/morphlab-horizontal-dark.svg"><img src="https://raw.githubusercontent.com/morphe-ai/.github/HEAD/profile/assets/morphlab-horizontal-light.svg" alt="MorphLab" height="40"></picture></a>
 <br><br>
 <b>Breed, watch and keep living morphs.</b>
@@ -25,7 +25,7 @@ A lab to grow a morph on your own data, look inside it, and compare it with clas
 <br><br>
 <sub>In preview · <a href="https://morphe.ai/products">morphe.ai/products</a></sub>
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <a href="https://morphe.ai/products"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/morphe-ai/.github/HEAD/profile/assets/morphbot-horizontal-dark.svg"><img src="https://raw.githubusercontent.com/morphe-ai/.github/HEAD/profile/assets/morphbot-horizontal-light.svg" alt="MorphBot" height="40"></picture></a>
 <br><br>
 <b>Living morphs at work, with a person in charge.</b>
@@ -34,7 +34,9 @@ Living morphs at work on real tasks, with a person who approves each action befo
 <br><br>
 <sub>In preview · <a href="https://morphe.ai/products">morphe.ai/products</a></sub>
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://openmorph.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/morphe-ai/.github/HEAD/profile/assets/openmorph-horizontal-dark.svg"><img src="https://raw.githubusercontent.com/morphe-ai/.github/HEAD/profile/assets/openmorph-horizontal-light.svg" alt="OpenMorph" height="40"></picture></a>
 <br><br>
 <b>The open library living morphs grow from.</b>
@@ -42,6 +44,15 @@ Living morphs at work on real tasks, with a person who approves each action befo
 The open library living morphs grow from, with the docs and the Academy to learn to grow your own.
 <br><br>
 <sub>In preview · <a href="https://openmorph.org">openmorph.org</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://morphe.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/morphe-ai/.github/HEAD/profile/assets/morphguard-horizontal-dark.svg"><img src="https://raw.githubusercontent.com/morphe-ai/.github/HEAD/profile/assets/morphguard-horizontal-light.svg" alt="MorphGuard" height="40"></picture></a>
+<br><br>
+<b>Watches what AI does, not what it says.</b>
+<br><br>
+MorphGuard watches what AI does, not what it says: a guard for the AI agents an organisation runs and for the servers anyone's AI can reach.
+<br><br>
+<sub>In development · <a href="https://morphe.ai">morphe.ai</a></sub>
 </td>
 </tr>
 </table>
